@@ -1,16 +1,74 @@
-  {
-    "Index": {
-      "Skills": "Skills",
-      "Home": "Home",
-      "Experience": "Experience",
-      "Projects": "Projects",
-      "Contact": "Contact",
-      "english" : "en",
-      "japan" : "jp",
-      "selectLanguage" : "en",
-      "intro" : "Hello I'm",
-      "name" : "Aung Myo Myat",
-      "download" : "Download CV"
+{
+  "Meta": {
+    "title": "Aung Myo Myat, web developer",
+    "description": "Aung Myo Myat is a web developer who started as a QA engineer. See the work, skills and contact details."
+  },
+  "Nav": {
+    "label": "Main",
+    "name": "Aung Myo Myat",
+    "work": "Work",
+    "path": "Path",
+    "skills": "Skills",
+    "contact": "Contact",
+    "menu": "Menu",
+    "otherLanguage": "日本語",
+    "theme": "Switch light or dark mode"
+  },
+  "Hero": {
+    "headline": "I used to break software. Now I build it.",
+    "intro": "I’m Aung Myo Myat, a web developer. I started as a QA engineer, finding what was wrong with an app. Now I’m the one who builds it.",
+    "broken": "You broke it. Good find. Push the letters around, then let me repair it.",
+    "fixed": "All fixed. That’s the job: find what’s broken and make it work.",
+    "break": "Break this page",
+    "fix": "Fix it",
+    "contact": "Contact me"
+  },
+  "Work": {
+    "title": "Things I’ve built",
+    "cloudAcademy": "Exam prep for AWS and Kubernetes certifications, explained in Burmese: 1,173 practice questions, timed mock exams and hands-on labs. Built with Next.js, TypeScript and Postgres.",
+    "cloudAcademyImage": "Cloud Academy, showing the AWS learning roadmap explained in Burmese",
+    "openCloudAcademy": "Open Cloud Academy",
+    "bayDin": "A Burmese fortune-telling app. Pick a question, point at a number, get your answer. Built with Next.js, Express and MongoDB.",
+    "openBayDin": "Open the app",
+    "blog": "A blog in the style of Medium, where people follow writers, like posts and comment. Built with Next.js, Express and MongoDB.",
+    "openBlog": "Open the blog"
+  },
+  "Path": {
+    "title": "From testing to building",
+    "student": {
+      "role": "Information Technology student",
+      "place": "Mawlamyine Technology University, 2014 to 2020",
+      "text": "Studied information technology, with a focus on computer science and programming."
+    },
+    "qa": {
+      "role": "Quality Assurance Engineer",
+      "place": "Qualy Myanmar, 2022 to 2023",
+      "text": "Tested software in Mawlamyine, with close attention to detail."
+    },
+    "developer": {
+      "role": "Web Developer",
+      "place": "GIC Myanmar, 2023 to present",
+      "text": "Building websites and web applications."
     }
+  },
+  "Skills": {
+    "title": "What I work with",
+    "note": "The bigger the word, the better I know it.",
+    "advanced": "Advanced",
+    "intermediate": "Intermediate",
+    "basic": "Basic"
+  },
+  "Contact": {
+    "title": "Tell me about your project",
+    "text": "Write to me here, or find me on GitHub and LinkedIn.",
+    "cv": "Download CV",
+    "name": "Your name",
+    "email": "Email address",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Message sent. Thank you, I’ll reply by email.",
+    "failed": "Your message wasn’t sent. Try again, or write to me on LinkedIn.",
+    "top": "Back to top"
   }
-
+}

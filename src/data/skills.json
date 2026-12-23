@@ -1,0 +1,5 @@
+{
+  "advanced": ["React", "JavaScript", "HTML", "Tailwind", "Node.js", "Express", "Git", "Postman"],
+  "intermediate": ["Next.js", "CSS", "Java", "MongoDB", "MySQL", "Docker", "GitLab"],
+  "basic": ["Python", "AWS"]
+}
