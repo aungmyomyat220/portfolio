@@ -1,15 +1,74 @@
 {
-  "Index": {
-    "Skills": "スケール",
-    "Home": "ホーム",
-    "Experience": "経験",
-    "Projects": "プロジェクト",
-    "Contact": "お問い合わせ",
-    "english" : "英語",
-    "japan" : "日本語",
-    "selectLanguage" : "jp",
-    "intro" : "こんにちは 私は",
-    "name" : "アウンミョーミャッ",
-    "download" : "ダウンロード"
+  "Meta": {
+    "title": "アウンミョーミャッ | ウェブ開発者",
+    "description": "QAエンジニア出身のウェブ開発者、アウンミョーミャッのポートフォリオです。制作物、スキル、連絡先を紹介しています。"
+  },
+  "Nav": {
+    "label": "メイン",
+    "name": "アウンミョーミャッ",
+    "work": "制作物",
+    "path": "経歴",
+    "skills": "スキル",
+    "contact": "お問い合わせ",
+    "menu": "メニュー",
+    "otherLanguage": "English",
+    "theme": "表示モードを切り替える"
+  },
+  "Hero": {
+    "headline": "壊す仕事から、つくる仕事へ。",
+    "intro": "ウェブ開発者のアウンミョーミャッです。QAエンジニアとしてアプリの不具合を見つける仕事から始め、今はつくる側にいます。",
+    "broken": "壊れましたね。お見事です。文字を動かしてみてください。そのあと直します。",
+    "fixed": "直りました。壊れているところを見つけて、動くようにする。それが私の仕事です。",
+    "break": "このページを壊す",
+    "fix": "直す",
+    "contact": "連絡する"
+  },
+  "Work": {
+    "title": "つくったもの",
+    "cloudAcademy": "AWSとKubernetesの認定試験対策アプリ。ビルマ語の解説つきで、練習問題1,173問、時間制限つき模擬試験、実践ラボを収録。Next.js、TypeScript、Postgresで開発。",
+    "cloudAcademyImage": "Cloud Academyの画面。AWSの学習ロードマップをビルマ語で解説",
+    "openCloudAcademy": "Cloud Academyを開く",
+    "bayDin": "ミャンマーの占いアプリ。質問を選び、数字を指すと答えが出ます。Next.js、Express、MongoDBで開発。",
+    "openBayDin": "アプリを開く",
+    "blog": "Medium風のブログアプリ。フォロー、いいね、コメントができます。Next.js、Express、MongoDBで開発。",
+    "openBlog": "ブログを開く"
+  },
+  "Path": {
+    "title": "テストから開発へ",
+    "student": {
+      "role": "情報技術専攻",
+      "place": "モーラミャイン工科大学、2014〜2020年",
+      "text": "情報技術を専攻し、コンピューターサイエンスとプログラミングを学びました。"
+    },
+    "qa": {
+      "role": "QAエンジニア",
+      "place": "Qualy Myanmar、2022〜2023年",
+      "text": "モーラミャインでソフトウェアのテストを担当し、細部まで品質を確認しました。"
+    },
+    "developer": {
+      "role": "ウェブ開発者",
+      "place": "GIC Myanmar、2023年〜現在",
+      "text": "ウェブサイトとウェブアプリケーションを開発しています。"
+    }
+  },
+  "Skills": {
+    "title": "使える技術",
+    "note": "文字が大きいほど得意です。",
+    "advanced": "上級",
+    "intermediate": "中級",
+    "basic": "初級"
+  },
+  "Contact": {
+    "title": "お仕事のご相談",
+    "text": "フォームのほか、GitHubやLinkedInからもどうぞ。",
+    "cv": "履歴書をダウンロード",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "message": "メッセージ",
+    "send": "送信する",
+    "sending": "送信中…",
+    "sent": "送信しました。ありがとうございます。メールで返信します。",
+    "failed": "送信できませんでした。もう一度お試しいただくか、LinkedInからご連絡ください。",
+    "top": "トップへ戻る"
   }
 }
