@@ -100,9 +100,9 @@ export default function Hero() {
               </div>
             </div>
           </div>
-          {/* A demo picture. To change it, replace public/image/portrait.jpg. */}
+          {/* To change the picture, replace public/image/portrait.jpg. */}
           <Image
-            src="/image/portrait.jpg" alt={t("portrait")} width={960} height={960} priority
+            src="/image/portrait.jpg" alt={t("portrait")} width={800} height={800} priority
             sizes="(min-width: 768px) 320px, 200px"
             className="aspect-square w-[200px] rounded-full object-cover object-top max-md:order-first md:w-full md:max-w-[320px] md:justify-self-end"
           />

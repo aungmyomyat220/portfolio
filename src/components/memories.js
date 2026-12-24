@@ -1,26 +1,34 @@
 import Image from "next/image";
 import {useLocale, useTranslations} from "next-intl";
 import SectionTitle from "@/components/section-title";
-import memories from "@/data/memories.json";
+import rows from "@/data/memories.json"; // oldest first, one list for each row on large screens
 
-// The pictures are placeholders. Put photos in public/image/memories and name them in memories.json.
+const PHONE_HEIGHT = 115; // px, before the photos grow to fill a row
+
+/** Each photo is as wide as its shape needs, so a row shares one height and nothing is cropped. */
 export default function Memories() {
   const t = useTranslations("Memories");
   const locale = useLocale();
   return (
     <section id="memories" className="wrap pt-20 md:pt-28">
       <SectionTitle className="mb-8 md:mb-10">{t("title")}</SectionTitle>
-      <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
-        {memories.map((photo, i) => (
-          <li key={photo.src} className={i === 0 ? "col-span-2 row-span-2" : i === memories.length - 1 ? "max-md:col-span-2" : ""}>
-            <Image
-              src={photo.src} alt={photo[locale]} width={1200} height={900}
-              sizes={i === 0 ? "(min-width: 768px) 740px, 95vw" : "(min-width: 768px) 365px, 48vw"}
-              className="size-full rounded-xl object-cover"
-            />
-          </li>
+      <div className="flex flex-wrap gap-3 md:flex-col md:flex-nowrap md:gap-4">
+        {rows.map((photos) => (
+          <div key={photos[0].src} className="contents md:flex md:gap-4">
+            {photos.map(({src, width, height, ...alt}) => {
+              const shape = width / height;
+              return (
+                <Image
+                  key={src} src={src} alt={alt[locale]} width={width} height={height}
+                  sizes={`(min-width: 768px) ${Math.round(shape * 420)}px, 95vw`}
+                  className="h-auto min-w-0 rounded-lg md:rounded-xl"
+                  style={{flex: `${shape} 1 ${Math.floor(shape * PHONE_HEIGHT)}px`, aspectRatio: shape}}
+                />
+              );
+            })}
+          </div>
         ))}
-      </ul>
+      </div>
     </section>
   );
 }
