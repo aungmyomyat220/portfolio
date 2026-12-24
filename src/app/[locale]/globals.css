@@ -104,7 +104,7 @@
   transition: rotate 0.4s, scale 0.4s;
 
   @media (width >= 48rem) {
-    padding: 12px 12px 0;
+    padding: 9px 9px 0;
   }
 
   & img {
@@ -129,10 +129,10 @@
   container-type: inline-size;
 
   & figcaption {
-    font-size: min(19px, 96cqw / var(--ems));
+    font-size: min(17px, 96cqw / var(--ems));
 
     @media (width >= 48rem) {
-      font-size: min(27px, 96cqw / var(--ems));
+      font-size: min(22px, 96cqw / var(--ems));
     }
   }
 }
