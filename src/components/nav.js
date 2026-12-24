@@ -3,7 +3,7 @@ import {useState} from "react";
 import {usePathname} from "next/navigation";
 import {useLocale, useTranslations} from "next-intl";
 
-const LINKS = [["work", "#work"], ["skills", "/techstack"], ["path", "#path"], ["contact", "#contact"]];
+const LINKS = [["work", "#work"], ["path", "#path"], ["skills", "/techstack"], ["contact", "#contact"]];
 
 function toggleTheme() {
   const dark = document.documentElement.classList.toggle("dark");

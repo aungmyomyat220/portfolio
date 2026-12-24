@@ -63,22 +63,6 @@ export class Balls {
     });
   }
 
-  /** Lines the balls up above the box, so that they rain in. */
-  lift() {
-    let x = 0;
-    let y = 0;
-    this.balls.forEach((ball) => {
-      if (x + ball.r * 2 > this.width) {
-        x = 0;
-        y -= 170;
-      }
-      ball.x = x + ball.r;
-      ball.y = y - ball.r;
-      ball.vx = (Math.random() - 0.5) * 8;
-      x += ball.r * 2 + 6;
-    });
-  }
-
   setMode(mode) {
     if (mode === this.mode) return;
     this.mode = mode;

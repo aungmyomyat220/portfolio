@@ -3,11 +3,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --paper: #f1f3f7;
+  --paper: #ffffff;
   --ink: #0b1633;
   --muted: #4c5775;
-  --line: #c3cadb;
-  --past: #96a3c4;
+  --line: #d5dae6;
   --now: #0b1f4b;
 }
 
@@ -16,7 +15,6 @@
   --ink: #f1f3f7;
   --muted: #aab1c8;
   --line: #27324f;
-  --past: #56648a;
   --now: #a9c7f2;
 }
 
@@ -24,12 +22,10 @@
   --color-night: #0b1633;
   --color-navy: #0b1f4b;
   --color-orange: #ff6a2b;
-  --color-amber: #ff9a2e;
   --color-sky: #a9c7f2;
   --color-maroon: #4a1a16;
   --color-maroon-cell: #5e2620;
   --color-peach: #ffd9c7;
-  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @theme inline {
@@ -37,7 +33,6 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-line: var(--line);
-  --color-past: var(--past);
   --color-now: var(--now);
   --font-sans: var(--font-schibsted), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
   --font-myanmar: var(--font-mm), sans-serif;
@@ -105,19 +100,8 @@
   }
 }
 
-.caret {
-  animation: blink 1.1s steps(1) infinite;
-}
-
-@keyframes blink {
-  50% {
-    opacity: 0;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .letter,
-  .caret {
+  .letter {
     animation: none;
   }
 }

@@ -1,7 +1,6 @@
 "use client";
 import {useEffect, useRef} from "react";
 import Image from "next/image";
-import TechLogo from "@/components/tech-logo";
 import skills from "@/data/skills.json";
 import {Balls} from "@/lib/balls";
 
@@ -44,7 +43,7 @@ export default function Orbit({fallen, label}) {
               top: `${(43 + RADIUS * Math.sin(angle)).toFixed(2)}%`,
             }}
           >
-            <TechLogo icon={icon} className="size-[58%]"/>
+            <Image src={`/image/tech/${icon}.svg`} alt="" width={48} height={48} draggable={false} className="size-[58%]"/>
           </span>
         );
       })}

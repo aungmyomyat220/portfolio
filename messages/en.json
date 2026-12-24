@@ -8,8 +8,8 @@
   "Nav": {
     "label": "Main",
     "name": "Aung Myo Myat",
-    "work": "Work",
-    "path": "Path",
+    "work": "Projects",
+    "path": "Experience",
     "skills": "Tech stack",
     "contact": "Contact",
     "menu": "Menu",
@@ -17,17 +17,19 @@
     "theme": "Switch light or dark mode"
   },
   "Hero": {
+    "name": "Aung Myo Myat",
+    "role": "Web Developer",
+    "intro": "I build websites and web applications at GIC Myanmar. I started as a QA engineer, so I know how to look for what can go wrong in an app.",
+    "portrait": "Portrait of Aung Myo Myat",
+    "cv": "Download CV",
     "headline": "I used to break software. Now I build it.",
-    "intro": "I’m Aung Myo Myat, a web developer. I started as a QA engineer, finding what was wrong with an app. Now I’m the one who builds it.",
     "broken": "You broke it. Good find. Throw things around, then let me repair it.",
     "fixed": "All fixed. That’s the job: find what’s broken and make it work.",
-    "portrait": "Portrait of Aung Myo Myat",
     "break": "Break this page",
-    "fix": "Fix it",
-    "contact": "Contact me"
+    "fix": "Fix it"
   },
   "Work": {
-    "title": "Things I’ve built",
+    "title": "Projects",
     "cloudAcademy": "Exam prep for AWS and Kubernetes certifications, explained in Burmese: 1,173 practice questions, timed mock exams and hands-on labs. Built with Next.js, TypeScript and Postgres.",
     "cloudAcademyImage": "Cloud Academy, showing the AWS learning roadmap explained in Burmese",
     "openCloudAcademy": "Open Cloud Academy",
@@ -37,28 +39,30 @@
     "openBlog": "Open the blog"
   },
   "Path": {
-    "title": "From testing to building",
+    "title": "Experience and education",
     "student": {
       "role": "Information Technology student",
-      "place": "Mawlamyine Technology University, 2014 to 2020",
-      "text": "Studied information technology, with a focus on computer science and programming."
+      "place": "Mawlamyine Technology University",
+      "text": "Studied information technology, with a focus on computer science and programming.",
+      "years": "2014 to 2020"
     },
     "qa": {
       "role": "Quality Assurance Engineer",
-      "place": "Qualy Myanmar, 2022 to 2023",
-      "text": "Tested software in Mawlamyine, with close attention to detail."
+      "place": "Qualy Myanmar",
+      "text": "Tested software in Mawlamyine, with close attention to detail.",
+      "years": "2022 to 2023"
     },
     "developer": {
       "role": "Web Developer",
-      "place": "GIC Myanmar, 2023 to present",
-      "text": "Building websites and web applications."
+      "place": "GIC Myanmar",
+      "text": "Building websites and web applications.",
+      "years": "2023 to present"
     }
   },
   "Skills": {
-    "title": "My tech stack",
-    "note": "The bigger the ball, the better I know it. Go on, throw them.",
-    "all": "See every skill and level",
-    "pageNote": "Everything I build with, and how well I know it.",
+    "title": "Tech stack",
+    "all": "See my level in each",
+    "pageNote": "What I work with, and how well I know it.",
     "home": "Back to the home page",
     "frontend": "Frontend",
     "backend": "Backend",
@@ -68,7 +72,7 @@
     "basic": "Basic"
   },
   "Contact": {
-    "title": "Tell me about your project",
+    "title": "Contact",
     "text": "Write to me here, or find me on GitHub and LinkedIn.",
     "cv": "Download CV",
     "name": "Your name",

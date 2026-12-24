@@ -10,8 +10,8 @@ export default function Home() {
       <Hero/>
       <main>
         <Work/>
-        <Skills/>
         <Path/>
+        <Skills/>
       </main>
       <Contact/>
     </div>

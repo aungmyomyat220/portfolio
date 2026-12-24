@@ -43,7 +43,7 @@ export default function ContactForm() {
         <button
           type="submit"
           aria-disabled={status === "sending"}
-          className="min-h-[60px] rounded-md bg-orange px-[34px] text-night text-[19px] font-bold transition-transform active:scale-96 aria-disabled:opacity-70"
+          className="min-h-[60px] rounded-md bg-white px-[34px] text-navy text-[19px] font-bold transition-transform active:scale-96 aria-disabled:opacity-70"
         >
           {t(status === "sending" ? "sending" : "send")}
         </button>
