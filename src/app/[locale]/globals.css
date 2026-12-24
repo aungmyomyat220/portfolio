@@ -4,23 +4,25 @@
 
 :root {
   --paper: #f1f3f7;
-  --ink: #0e1124;
-  --muted: #50566d;
-  --line: #c3c8d6;
-  --now: #2438ff;
+  --ink: #0b1633;
+  --muted: #4c5775;
+  --line: #c3cadb;
+  --past: #96a3c4;
+  --now: #0b1f4b;
 }
 
 .dark {
-  --paper: #0e1124;
+  --paper: #060d1f;
   --ink: #f1f3f7;
   --muted: #aab1c8;
-  --line: #343a55;
-  --now: #8590ff;
+  --line: #27324f;
+  --past: #56648a;
+  --now: #a9c7f2;
 }
 
 @theme {
-  --color-night: #0e1124;
-  --color-blue: #2438ff;
+  --color-night: #0b1633;
+  --color-navy: #0b1f4b;
   --color-orange: #ff6a2b;
   --color-amber: #ff9a2e;
   --color-sky: #a9c7f2;
@@ -35,8 +37,9 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-line: var(--line);
+  --color-past: var(--past);
   --color-now: var(--now);
-  --font-sans: var(--font-archivo), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-schibsted), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
   --font-myanmar: var(--font-mm), sans-serif;
 }
 
@@ -49,7 +52,7 @@
     background: var(--paper);
     color: var(--ink);
     font-size: 18px;
-    line-height: 1.5;
+    line-height: 1.6;
   }
 
   button {
@@ -72,12 +75,11 @@
   }
 }
 
-/* Archivo at its widest: the voice of the headlines */
+/* Headlines */
 @utility display {
-  font-stretch: 125%;
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
 }
 
 @utility link {

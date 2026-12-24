@@ -4,7 +4,7 @@ import SectionTitle from "@/components/section-title";
 
 // Bars share one time line, from 2014 to today.
 const STEPS = [
-  {key: "student", bar: "left-0 w-[46%] bg-muted"},
+  {key: "student", bar: "left-0 w-[46%] bg-past"},
   {key: "qa", bar: "left-[61.5%] w-[7.7%] bg-orange"},
   {key: "developer", bar: "left-[69.2%] right-0 bg-now"},
 ];
@@ -18,7 +18,7 @@ export default function Path() {
         <div key={key} className="mb-13">
           <div className="mb-[18px] flex flex-wrap justify-between gap-x-12 gap-y-1.5">
             <div>
-              <h3 className="text-3xl leading-tight font-bold">{t(`${key}.role`)}</h3>
+              <h3 className="text-[28px] leading-tight font-bold tracking-[-.02em]">{t(`${key}.role`)}</h3>
               <p className="mt-1 font-semibold">{t(`${key}.place`)}</p>
             </div>
             <p className="basis-[560px] text-muted">{t(`${key}.text`)}</p>

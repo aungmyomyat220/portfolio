@@ -35,7 +35,7 @@ function CloudAcademy({t}) {
         </Reveal>
       </div>
       <div className="mt-[22px] flex flex-wrap justify-between gap-x-12 gap-y-2">
-        <h3 className="text-3xl leading-tight font-bold">Cloud Academy</h3>
+        <h3 className="text-[28px] leading-tight font-bold tracking-[-.02em]">Cloud Academy</h3>
         <div className="basis-[620px]">
           <p className="text-muted">{t("cloudAcademy")}</p>
           <ProjectLink href="https://aws-academy-rho.vercel.app/#exam">{t("openCloudAcademy")}</ProjectLink>
@@ -49,7 +49,7 @@ function SmallProject({title, text, href, linkText, cover}) {
   return (
     <article className="group">
       {cover}
-      <h3 className="mt-[22px] mb-1 text-3xl leading-tight font-bold">{title}</h3>
+      <h3 className="mt-[22px] mb-1 text-[28px] leading-tight font-bold tracking-[-.02em]">{title}</h3>
       <p className="text-muted">{text}</p>
       <ProjectLink href={href}>{linkText}</ProjectLink>
     </article>
@@ -76,7 +76,7 @@ function BlogCover() {
       ))}
       <div className="flex h-4 shrink-0 items-center gap-2">
         <Reveal move="wipe" delay={BLOG_LINES.length * 260} className="h-4 w-[41%] bg-night"/>
-        <div className="caret h-10 w-[5px] bg-blue"/>
+        <div className="caret h-10 w-[5px] bg-navy"/>
       </div>
     </div>
   );

@@ -13,7 +13,7 @@ export default function Contact() {
   ];
 
   return (
-    <footer id="contact" className="mt-40 bg-blue text-white">
+    <footer id="contact" className="mt-40 bg-navy text-white">
       <div className="wrap pt-22 pb-9 md:pt-28">
         <div className="grid gap-x-20 gap-y-14 lg:grid-cols-2">
           <div>

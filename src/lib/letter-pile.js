@@ -39,9 +39,11 @@ export class LetterPile {
     });
 
     const box = this.hero.getBoundingClientRect();
-    const ground = this.floor.getBoundingClientRect().top - box.top - 26;
+    const area = this.floor.getBoundingClientRect(); // letters land above this, within its width
+    const ground = area.top - box.top - 26;
+    const areaLeft = area.left - box.left;
     const size = parseFloat(getComputedStyle(letters[0]).fontSize);
-    const columns = Math.max(4, Math.floor((box.width - 40) / (size * 0.84)));
+    const columns = Math.max(4, Math.floor(area.width / (size * 0.72)));
     const slots = shuffledIndexes(letters.length);
 
     this.bits = letters.map((el, i) => {
@@ -50,9 +52,9 @@ export class LetterPile {
       const top = rect.top - box.top;
       const column = slots[i] % columns;
       const row = Math.floor(slots[i] / columns);
-      const centre = 20 + ((column + 0.5) * (box.width - 40)) / columns;
-      const minX = 8 - left;
-      const maxX = box.width - left - rect.width - 8;
+      const centre = areaLeft + ((column + 0.5) * area.width) / columns;
+      const minX = areaLeft - left;
+      const maxX = areaLeft + area.width - left - rect.width;
       return {
         el, left, top, width: rect.width, height: rect.height,
         x: 0, y: 0, angle: 0,

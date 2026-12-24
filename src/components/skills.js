@@ -3,8 +3,8 @@ import SectionTitle from "@/components/section-title";
 import skills from "@/data/skills.json";
 
 const LEVELS = [
-  {key: "advanced", type: "display text-[clamp(36px,5.6vw,80px)] leading-[1.12]"},
-  {key: "intermediate", type: "text-[clamp(26px,3.1vw,44px)] leading-tight font-semibold tracking-[-.015em]"},
+  {key: "advanced", type: "display text-[clamp(32px,4.6vw,64px)] leading-[1.15]"},
+  {key: "intermediate", type: "text-[clamp(24px,2.7vw,38px)] leading-snug font-medium tracking-[-.02em]"},
   {key: "basic", type: "text-2xl"},
 ];
 
