@@ -8,8 +8,8 @@ const figtree = Figtree({subsets: ["latin"], variable: "--font-figtree"});
 const japanese = Noto_Sans_JP({preload: false, variable: "--font-jp"});
 const myanmar = Noto_Sans_Myanmar({preload: false, weight: ["400", "800"], variable: "--font-mm"});
 
-// Runs before the first paint, so a saved dark theme does not flash white.
-const applySavedTheme = `try{if(localStorage.getItem("Theme")==="dark")document.documentElement.classList.add("dark")}catch{}`;
+// Runs before the first paint, so a saved light theme does not flash navy.
+const applySavedTheme = `try{if(localStorage.getItem("Theme")==="light")document.documentElement.classList.add("light")}catch{}`;
 
 export async function generateMetadata({params}) {
   const {locale} = await params;

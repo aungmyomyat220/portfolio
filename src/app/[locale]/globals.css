@@ -1,33 +1,24 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
+/* Navy is the main look. The button in the menu switches to light. Every page uses only these colors. */
 :root {
+  color-scheme: dark;
+  --paper: #0b1f4b;
+  --soft: #142c63;
+  --line: #2b4279;
+  --ink: #f4f6fb;
+  --muted: #b6c2e0;
+  --accent: #a9c7f2;
+}
+
+.light {
+  color-scheme: light;
   --paper: #ffffff;
-  --ink: #0b1633;
+  --soft: #edf1f9;
+  --line: #d9dfec;
+  --ink: #0b1f4b;
   --muted: #4c5775;
-  --line: #dde2ec;
-  --soft: #eef2fa;
-  --now: #0b1f4b;
-}
-
-.dark {
-  --paper: #060d1f;
-  --ink: #f1f3f7;
-  --muted: #aab1c8;
-  --line: #27324f;
-  --soft: #101b36;
-  --now: #a9c7f2;
-}
-
-@theme {
-  --color-night: #0b1633;
-  --color-navy: #0b1f4b;
-  --color-orange: #ff6a2b;
-  --color-sky: #a9c7f2;
-  --color-maroon: #4a1a16;
-  --color-maroon-cell: #5e2620;
-  --color-peach: #ffd9c7;
+  --accent: #2f5296;
 }
 
 @theme inline {
@@ -36,7 +27,7 @@
   --color-muted: var(--muted);
   --color-line: var(--line);
   --color-soft: var(--soft);
-  --color-now: var(--now);
+  --color-accent: var(--accent);
   --font-sans: var(--font-figtree), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
   --font-myanmar: var(--font-mm), sans-serif;
 }

@@ -8,7 +8,7 @@ export default function BayDinBoard() {
       {NUMBERS.map((number, i) => (
         <span
           key={i}
-          className={`flex aspect-[5/4] items-center justify-center rounded text-[clamp(12px,1.3vw,17px)] leading-none ${i === PICKED ? "bg-peach text-maroon" : "bg-maroon-cell"}`}
+          className={`flex aspect-[5/4] items-center justify-center rounded text-[clamp(12px,1.3vw,17px)] leading-none ${i === PICKED ? "bg-accent text-paper" : "bg-paper"}`}
         >
           {number}
         </span>
