@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Aung Myo Myat, web developer",
-    "description": "Aung Myo Myat is a web developer who started as a QA engineer. See the work, skills and contact details.",
+    "description": "Aung Myo Myat is a web developer who started as a QA engineer. See the projects, timeline and tech stack.",
     "techTitle": "Tech stack | Aung Myo Myat",
     "techDescription": "The frontend, backend and tools Aung Myo Myat works with, and how well."
   },
@@ -9,12 +9,12 @@
     "label": "Main",
     "name": "Aung Myo Myat",
     "work": "Projects",
-    "path": "Experience",
     "skills": "Tech stack",
-    "contact": "Contact",
     "menu": "Menu",
     "otherLanguage": "日本語",
-    "theme": "Switch light or dark mode"
+    "theme": "Switch light or dark mode",
+    "timeline": "Timeline",
+    "memories": "Memories"
   },
   "Hero": {
     "name": "Aung Myo Myat",
@@ -23,7 +23,7 @@
     "portrait": "Portrait of Aung Myo Myat",
     "cv": "Download CV",
     "headline": "I used to break software. Now I build it.",
-    "broken": "You broke it. Good find. Throw things around, then let me repair it.",
+    "broken": "You broke it. Good find. Push the letters around, then let me repair it.",
     "fixed": "All fixed. That’s the job: find what’s broken and make it work.",
     "break": "Break this page",
     "fix": "Fix it",
@@ -39,8 +39,20 @@
     "blog": "A blog in the style of Medium, where people follow writers, like posts and comment.",
     "openBlog": "Open the blog"
   },
-  "Path": {
-    "title": "Experience",
+  "Skills": {
+    "title": "Tech stack",
+    "all": "See my level in each",
+    "pageNote": "What I work with, and how well I know it.",
+    "home": "Back to the home page",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools",
+    "advanced": "Advanced",
+    "intermediate": "Intermediate",
+    "basic": "Basic"
+  },
+  "Timeline": {
+    "title": "Timeline",
     "student": {
       "role": "Information Technology student",
       "place": "Mawlamyine Technology University",
@@ -60,29 +72,10 @@
       "years": "2023 to present"
     }
   },
-  "Skills": {
-    "title": "Tech stack",
-    "all": "See my level in each",
-    "pageNote": "What I work with, and how well I know it.",
-    "home": "Back to the home page",
-    "frontend": "Frontend",
-    "backend": "Backend",
-    "tools": "Tools",
-    "advanced": "Advanced",
-    "intermediate": "Intermediate",
-    "basic": "Basic"
+  "Memories": {
+    "title": "Memories"
   },
-  "Contact": {
-    "title": "Contact",
-    "text": "Write to me here, or find me on GitHub and LinkedIn.",
-    "cv": "Download CV",
-    "name": "Your name",
-    "email": "Email address",
-    "message": "Message",
-    "send": "Send message",
-    "sending": "Sending…",
-    "sent": "Message sent. Thank you, I’ll reply by email.",
-    "failed": "Your message wasn’t sent. Try again, or write to me on LinkedIn.",
-    "top": "Back to top"
+  "Footer": {
+    "cv": "Download CV"
   }
 }

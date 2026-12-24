@@ -8,7 +8,7 @@ function Level({level, label}) {
   const filled = LEVELS.indexOf(level) + 1;
   return (
     <span className="flex items-center gap-2 text-[15px] text-muted">
-      <span aria-hidden="true" className="flex gap-1 text-now max-sm:hidden">
+      <span aria-hidden="true" className="flex gap-1 text-accent max-sm:hidden">
         {LEVELS.map((step, i) => (
           <span key={step} className={`size-2 rounded-full border border-current ${i < filled ? "bg-current" : ""}`}/>
         ))}

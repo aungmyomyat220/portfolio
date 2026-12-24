@@ -1,7 +1,8 @@
-import Contact from "@/components/contact";
+import Footer from "@/components/footer";
 import Hero from "@/components/hero";
-import Path from "@/components/path";
+import Memories from "@/components/memories";
 import Skills from "@/components/skills";
+import Timeline from "@/components/timeline";
 import Work from "@/components/work";
 
 export default function Home() {
@@ -10,10 +11,11 @@ export default function Home() {
       <Hero/>
       <main>
         <Work/>
-        <Path/>
+        <Timeline/>
         <Skills/>
+        <Memories/>
       </main>
-      <Contact/>
+      <Footer/>
     </div>
   );
 }

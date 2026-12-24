@@ -1,33 +1,24 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
+/* Navy is the main look. The button in the menu switches to light. Every page uses only these colors. */
 :root {
+  color-scheme: dark;
+  --paper: #0b1f4b;
+  --soft: #142c63;
+  --line: #2b4279;
+  --ink: #f4f6fb;
+  --muted: #b6c2e0;
+  --accent: #a9c7f2;
+}
+
+.light {
+  color-scheme: light;
   --paper: #ffffff;
-  --ink: #0b1633;
+  --soft: #edf1f9;
+  --line: #d9dfec;
+  --ink: #0b1f4b;
   --muted: #4c5775;
-  --line: #dde2ec;
-  --soft: #eef2fa;
-  --now: #0b1f4b;
-}
-
-.dark {
-  --paper: #060d1f;
-  --ink: #f1f3f7;
-  --muted: #aab1c8;
-  --line: #27324f;
-  --soft: #101b36;
-  --now: #a9c7f2;
-}
-
-@theme {
-  --color-night: #0b1633;
-  --color-navy: #0b1f4b;
-  --color-orange: #ff6a2b;
-  --color-sky: #a9c7f2;
-  --color-maroon: #4a1a16;
-  --color-maroon-cell: #5e2620;
-  --color-peach: #ffd9c7;
+  --accent: #2f5296;
 }
 
 @theme inline {
@@ -36,8 +27,9 @@
   --color-muted: var(--muted);
   --color-line: var(--line);
   --color-soft: var(--soft);
-  --color-now: var(--now);
+  --color-accent: var(--accent);
   --font-sans: var(--font-figtree), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
+  --font-handwritten: var(--font-hand), var(--font-hand-jp), cursive;
   --font-myanmar: var(--font-mm), sans-serif;
 }
 
@@ -101,6 +93,51 @@
   }
 }
 
+/* A printed photo, faded by time. Pointing at it brings the color back. */
+.print {
+  position: relative;
+  rotate: var(--tilt);
+  border-radius: 2px;
+  background: #f7f2e6;
+  padding: 7px 7px 0;
+  color: #39415c;
+  box-shadow: 0 1px 2px rgb(5 12 32 / 0.35), 0 12px 26px rgb(5 12 32 / 0.3);
+  transition: rotate 0.4s, scale 0.4s;
+
+  @media (width >= 48rem) {
+    padding: 12px 12px 0;
+  }
+
+  & img {
+    filter: sepia(0.38) saturate(0.8) contrast(0.92) brightness(1.04);
+    transition: filter 0.6s;
+  }
+
+  &:hover {
+    z-index: 1;
+    rotate: 0deg;
+    scale: 1.04;
+  }
+
+  &:hover img {
+    filter: none;
+  }
+}
+
+/* The strip of tape that holds it on the page */
+.print::before {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  width: 84px;
+  max-width: 45%;
+  height: 24px;
+  background: rgb(233 220 180 / 0.72);
+  content: "";
+  rotate: -3deg;
+  translate: -50%;
+}
+
 .letter {
   display: inline-block;
   pointer-events: none;
@@ -117,5 +154,10 @@
 @media (prefers-reduced-motion: reduce) {
   .letter {
     animation: none;
+  }
+
+  .print,
+  .print img {
+    transition: none;
   }
 }

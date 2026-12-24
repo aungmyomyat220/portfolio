@@ -1,8 +1,8 @@
 "use client";
 import {useEffect, useRef, useState} from "react";
+import Image from "next/image";
 import {useLocale, useTranslations} from "next-intl";
 import Nav from "@/components/nav";
-import Orbit from "@/components/orbit";
 import {CV} from "@/data/links";
 import {LetterPile} from "@/lib/letter-pile";
 
@@ -82,30 +82,30 @@ export default function Hero() {
     <header
       ref={heroRef}
       onPointerMove={(e) => broken && pileRef.current.push(e.clientX, e.clientY)}
-      className={`overflow-hidden transition-colors duration-350 ${broken ? "bg-orange text-night" : "bg-navy text-white"}`}
+      className="overflow-hidden"
     >
-      <div className="wrap pt-5 pb-14 md:pb-20">
+      <div className="wrap pt-5 pb-6 md:pb-10">
         <Nav/>
-        <div className="mt-12 grid items-center gap-x-12 gap-y-12 md:mt-16 md:grid-cols-[minmax(0,1fr)_34%] lg:gap-x-16">
+        <div className="mt-12 grid items-center gap-x-12 gap-y-9 md:mt-16 md:grid-cols-[minmax(0,1fr)_30%] lg:gap-x-16">
           <div>
-            <p className={`mb-4 text-lg font-medium ${broken ? "" : "text-sky"}`}>{t("name")}{t("comma")}{t("role")}</p>
+            <p className="mb-4 text-lg font-medium text-accent">{t("name")}{t("comma")}{t("role")}</p>
             <Headline locale={locale} label={t("headline")}/>
             <div ref={floorRef} className="pt-7">
               <p aria-live="polite" className="mb-8 min-h-[120px] max-w-[34em] text-lg sm:min-h-[90px] lg:min-h-[60px] text-pretty">
                 {t(broken ? "broken" : mode === "fixed" ? "fixed" : "intro")}
               </p>
               <div className="flex flex-wrap gap-3">
-                <a
-                  href={CV} target="_blank" rel="noopener noreferrer"
-                  className={`button ${broken ? "border-night bg-night text-white" : "border-white bg-white text-navy"}`}
-                >
-                  {t("cv")}
-                </a>
-                <button type="button" onClick={toggle} className="button">{t(broken ? "fix" : "break")}</button>
+                <a href={CV} target="_blank" rel="noopener noreferrer" className="button border-ink bg-ink text-paper">{t("cv")}</a>
+                <button type="button" onClick={toggle} className="button border-line">{t(broken ? "fix" : "break")}</button>
               </div>
             </div>
           </div>
-          <Orbit fallen={broken} label={t("portrait")}/>
+          {/* To change the picture, replace public/image/portrait.jpg. */}
+          <Image
+            src="/image/portrait.jpg" alt={t("portrait")} width={800} height={800} priority
+            sizes="(min-width: 768px) 320px, 200px"
+            className="aspect-square w-[200px] rounded-full object-cover object-top max-md:order-first md:w-full md:max-w-[320px] md:justify-self-end"
+          />
         </div>
       </div>
     </header>

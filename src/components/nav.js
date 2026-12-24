@@ -3,12 +3,12 @@ import {useState} from "react";
 import {usePathname} from "next/navigation";
 import {useLocale, useTranslations} from "next-intl";
 
-const LINKS = [["work", "#work"], ["path", "#path"], ["skills", "/techstack"], ["contact", "#contact"]];
+const LINKS = [["work", "#work"], ["timeline", "#timeline"], ["skills", "/techstack"], ["memories", "#memories"]];
 
 function toggleTheme() {
-  const dark = document.documentElement.classList.toggle("dark");
+  const light = document.documentElement.classList.toggle("light");
   try {
-    localStorage.setItem("Theme", dark ? "dark" : "light");
+    localStorage.setItem("Theme", light ? "light" : "dark");
   } catch {
     // Storage can be blocked. The theme still changes for this visit.
   }
