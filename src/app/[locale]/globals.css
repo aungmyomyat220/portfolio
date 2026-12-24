@@ -92,20 +92,15 @@
   }
 }
 
-/* A printed photo, faded by time. Pointing at it brings the color back. */
+/* A printed photo, faded by time. Pointing at it enlarges it and brings the color back. */
 .print {
   position: relative;
   rotate: var(--tilt);
   border-radius: 2px;
   background: #f7f2e6;
-  padding: 7px 7px 0;
-  color: #39415c;
-  box-shadow: 0 1px 2px rgb(5 12 32 / 0.35), 0 12px 26px rgb(5 12 32 / 0.3);
+  padding: 4px 4px 11px;
+  box-shadow: 0 1px 2px rgb(5 12 32 / 0.35), 0 5px 12px rgb(5 12 32 / 0.3);
   transition: rotate 0.4s, scale 0.4s;
-
-  @media (width >= 48rem) {
-    padding: 9px 9px 0;
-  }
 
   & img {
     filter: sepia(0.38) saturate(0.8) contrast(0.92) brightness(1.04);
@@ -115,39 +110,15 @@
   &:hover {
     z-index: 1;
     rotate: 0deg;
-    scale: 1.04;
+
+    @media (hover: hover) {
+      scale: 1.7;
+    }
   }
 
   &:hover img {
     filter: none;
   }
-}
-
-/* The strip of tape that holds it on the page */
-/* A caption shrinks to fit its photo. --ems is its length in letter widths. */
-.print {
-  container-type: inline-size;
-
-  & figcaption {
-    font-size: min(17px, 96cqw / var(--ems));
-
-    @media (width >= 48rem) {
-      font-size: min(22px, 96cqw / var(--ems));
-    }
-  }
-}
-
-.print::before {
-  position: absolute;
-  top: -11px;
-  left: 50%;
-  width: 84px;
-  max-width: 45%;
-  height: 24px;
-  background: rgb(233 220 180 / 0.72);
-  content: "";
-  rotate: -3deg;
-  translate: -50%;
 }
 
 .letter {

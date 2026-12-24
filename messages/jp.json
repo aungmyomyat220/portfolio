@@ -74,7 +74,11 @@
     }
   },
   "Memories": {
-    "title": "思い出"
+    "title": "思い出",
+    "childhood": "子どものころ",
+    "student": "学生時代",
+    "work": "仕事",
+    "japan": "日本"
   },
   "Footer": {
     "cv": "履歴書をダウンロード"
