@@ -74,7 +74,11 @@
     }
   },
   "Memories": {
-    "title": "Memories"
+    "title": "Memories",
+    "childhood": "Childhood",
+    "student": "Student days",
+    "work": "Work",
+    "japan": "Japan"
   },
   "Footer": {
     "cv": "Download CV"

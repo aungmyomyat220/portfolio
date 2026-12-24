@@ -1,21 +1,33 @@
 [
-  [
-    {"src": "/image/memories/bike.webp", "width": 961, "height": 1280, "en": {"caption": "First wheels", "alt": "A small child in sunglasses on a bicycle"}, "jp": {"caption": "はじめての自転車", "alt": "サングラスをかけて自転車に乗る子ども"}},
-    {"src": "/image/memories/school.webp", "width": 952, "height": 943, "en": {"caption": "Uniform days", "alt": "A child in a white and green school uniform"}, "jp": {"caption": "制服のころ", "alt": "白と緑の制服を着た子ども"}},
-    {"src": "/image/memories/three.webp", "width": 1600, "height": 1197, "en": {"caption": "Side by side", "alt": "Three children sitting together"}, "jp": {"caption": "三人ならんで", "alt": "並んで座る3人の子ども"}}
-  ],
-  [
-    {"src": "/image/memories/tree.webp", "width": 774, "height": 774, "en": {"caption": "Under the tree", "alt": "Three students sitting under a tree"}, "jp": {"caption": "木の下で", "alt": "木の下に座る3人の学生"}},
-    {"src": "/image/memories/friends.webp", "width": 1280, "height": 720, "en": {"caption": "All in white", "alt": "A group of friends dressed in white"}, "jp": {"caption": "白い服の日", "alt": "白い服を着た友人たち"}},
-    {"src": "/image/memories/selfie.webp", "width": 642, "height": 854, "en": {"caption": "Squeezed in", "alt": "A group selfie outdoors under the trees"}, "jp": {"caption": "ぎゅっと一枚", "alt": "木の下で撮ったグループの自撮り"}}
-  ],
-  [
-    {"src": "/image/memories/office.webp", "width": 1600, "height": 900, "en": {"caption": "Office days", "alt": "Five colleagues at their desks with laptops"}, "jp": {"caption": "オフィスの日々", "alt": "ノートパソコンの並ぶ机と5人の同僚"}},
-    {"src": "/image/memories/lunch.webp", "width": 810, "height": 810, "en": {"caption": "One long table", "alt": "A long table of people sharing a meal"}, "jp": {"caption": "長いテーブル", "alt": "長いテーブルを囲む食事会"}},
-    {"src": "/image/memories/blossom.webp", "width": 1200, "height": 1600, "en": {"caption": "Cherry blossom", "alt": "Two people on a path beside cherry blossom"}, "jp": {"caption": "桜の道", "alt": "桜のそばの道に立つ2人"}}
-  ],
-  [
-    {"src": "/image/memories/travel.webp", "width": 1600, "height": 1200, "en": {"caption": "Everyone in!", "alt": "Five people taking a selfie in front of a large tree"}, "jp": {"caption": "みんなで", "alt": "大きな木の前で自撮りをする5人"}},
-    {"src": "/image/memories/statues.webp", "width": 1600, "height": 1200, "en": {"caption": "With the moai", "alt": "A person standing in front of seven moai statues"}, "jp": {"caption": "モアイと一緒に", "alt": "7体のモアイ像の前に立つ人"}}
-  ]
+  {
+    "step": "childhood",
+    "photos": [
+      {"src": "/image/memories/bike.webp", "width": 961, "height": 1280, "alt": {"en": "A small child in sunglasses on a bicycle", "jp": "サングラスをかけて自転車に乗る子ども"}},
+      {"src": "/image/memories/school.webp", "width": 952, "height": 943, "alt": {"en": "A child in a white and green school uniform", "jp": "白と緑の制服を着た子ども"}},
+      {"src": "/image/memories/three.webp", "width": 1600, "height": 1197, "alt": {"en": "Three children sitting together", "jp": "並んで座る3人の子ども"}}
+    ]
+  },
+  {
+    "step": "student",
+    "photos": [
+      {"src": "/image/memories/tree.webp", "width": 774, "height": 774, "alt": {"en": "Three students sitting under a tree", "jp": "木の下に座る3人の学生"}},
+      {"src": "/image/memories/friends.webp", "width": 1280, "height": 720, "alt": {"en": "A group of friends dressed in white", "jp": "白い服を着た友人たち"}},
+      {"src": "/image/memories/selfie.webp", "width": 642, "height": 854, "alt": {"en": "A group selfie outdoors under the trees", "jp": "木の下で撮ったグループの自撮り"}}
+    ]
+  },
+  {
+    "step": "work",
+    "photos": [
+      {"src": "/image/memories/office.webp", "width": 1600, "height": 900, "alt": {"en": "Five colleagues at their desks with laptops", "jp": "ノートパソコンの並ぶ机と5人の同僚"}},
+      {"src": "/image/memories/lunch.webp", "width": 810, "height": 810, "alt": {"en": "A long table of people sharing a meal", "jp": "長いテーブルを囲む食事会"}}
+    ]
+  },
+  {
+    "step": "japan",
+    "photos": [
+      {"src": "/image/memories/blossom.webp", "width": 1200, "height": 1600, "alt": {"en": "Two people on a path beside cherry blossom", "jp": "桜のそばの道に立つ2人"}},
+      {"src": "/image/memories/travel.webp", "width": 1600, "height": 1200, "alt": {"en": "Five people taking a selfie in front of a large tree", "jp": "大きな木の前で自撮りをする5人"}},
+      {"src": "/image/memories/statues.webp", "width": 1600, "height": 1200, "alt": {"en": "A person standing in front of seven moai statues", "jp": "7体のモアイ像の前に立つ人"}}
+    ]
+  }
 ]

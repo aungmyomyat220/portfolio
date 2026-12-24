@@ -1,47 +1,41 @@
 import Image from "next/image";
 import {useLocale, useTranslations} from "next-intl";
-import Reveal from "@/components/reveal";
 import SectionTitle from "@/components/section-title";
-import rows from "@/data/memories.json"; // oldest first, one list for each row on large screens
+import TimelineStep from "@/components/timeline-step";
+import steps from "@/data/memories.json"; // oldest first
 
-const PHONE_HEIGHT = 100; // px, before the photos grow to fill a row
-const TILTS = [-3, 1.5, -1, 2.5, -1.5, 3, 1, -2.5, 2, -1.5, 1.5]; // degrees
+const HEIGHT = 100; // px, the tallest a photo gets
+const TILTS = [-2, 1.5, -1]; // degrees
 
-/** An old photo album. Each photo is as wide as its shape needs, so nothing is cropped. */
+/** Small old prints on a timeline. Each is as wide as its shape needs, so nothing is cropped. */
 export default function Memories() {
   const t = useTranslations("Memories");
   const locale = useLocale();
-  let count = 0;
   return (
     <section id="memories" className="wrap pt-20 md:pt-28">
       <SectionTitle className="mb-8 md:mb-10">{t("title")}</SectionTitle>
-      <div className="flex flex-wrap gap-x-3.5 gap-y-7 rounded-xl bg-soft px-4 py-9 md:flex-col md:flex-nowrap md:gap-y-12 md:px-12 md:py-16">
-        {rows.map((photos) => (
-          <div key={photos[0].src} className="contents md:flex md:items-center md:gap-8">
-            {photos.map(({src, width, height, [locale]: {caption, alt}}) => {
-              const shape = width / height;
-              return (
-                <Reveal
-                  as="figure" key={src} className="print min-w-0"
-                  style={{"--tilt": `${TILTS[count++ % TILTS.length]}deg`, flex: `${shape} 1 ${Math.floor(shape * PHONE_HEIGHT)}px`}}
-                >
-                  <Image
-                    src={src} alt={alt} width={width} height={height}
-                    sizes={`(min-width: 768px) ${Math.round(shape * 380)}px, 90vw`}
-                    className="h-auto w-full"
-                  />
-                  <figcaption
-                    className="py-1 text-center font-handwritten leading-snug whitespace-nowrap md:py-2"
-                    style={{"--ems": caption.length * (locale === "jp" ? 1 : 0.5)}}
+      <ol>
+        {steps.map(({step, photos}, i) => (
+          <TimelineStep
+            key={step} current={i === steps.length - 1} className="pb-7"
+            label={<span className="font-handwritten text-[22px] leading-none">{t(step)}</span>}
+          >
+            <div className="flex items-start gap-2.5 max-md:mt-2.5 md:gap-4">
+              {photos.map(({src, width, height, alt}, n) => {
+                const shape = width / height;
+                return (
+                  <div
+                    key={src} className="print min-w-0"
+                    style={{"--tilt": `${TILTS[n % TILTS.length]}deg`, flex: `${shape} 1 0`, maxWidth: Math.round(shape * HEIGHT)}}
                   >
-                    {caption}
-                  </figcaption>
-                </Reveal>
-              );
-            })}
-          </div>
+                    <Image src={src} alt={alt[locale]} width={width} height={height} sizes="280px" className="h-auto w-full"/>
+                  </div>
+                );
+              })}
+            </div>
+          </TimelineStep>
         ))}
-      </div>
+      </ol>
     </section>
   );
 }
