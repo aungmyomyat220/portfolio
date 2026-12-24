@@ -1,34 +1,25 @@
 import {useTranslations} from "next-intl";
-import Reveal from "@/components/reveal";
 import SectionTitle from "@/components/section-title";
 
-// Bars share one time line, from 2014 to today.
-const STEPS = [
-  {key: "student", bar: "left-0 w-[46%] bg-muted"},
-  {key: "qa", bar: "left-[61.5%] w-[7.7%] bg-orange"},
-  {key: "developer", bar: "left-[69.2%] right-0 bg-now"},
-];
+const STEPS = ["developer", "qa", "student"];
 
 export default function Path() {
   const t = useTranslations("Path");
   return (
-    <section id="path" className="wrap pt-22 md:pt-40">
-      <SectionTitle className="mb-14 max-w-[12em]">{t("title")}</SectionTitle>
-      {STEPS.map(({key, bar}) => (
-        <div key={key} className="mb-13">
-          <div className="mb-[18px] flex flex-wrap justify-between gap-x-12 gap-y-1.5">
+    <section id="path" className="wrap pt-20 md:pt-28">
+      <SectionTitle className="mb-6 md:mb-8">{t("title")}</SectionTitle>
+      <ol>
+        {STEPS.map((key) => (
+          <li key={key} className="grid gap-x-10 gap-y-1 border-t border-line py-6 md:grid-cols-[1fr_3fr]">
+            <p className="text-muted">{t(`${key}.years`)}</p>
             <div>
-              <h3 className="text-3xl leading-tight font-bold">{t(`${key}.role`)}</h3>
-              <p className="mt-1 font-semibold">{t(`${key}.place`)}</p>
+              <h3 className="text-xl leading-snug font-semibold">{t(`${key}.role`)}</h3>
+              <p className="font-medium">{t(`${key}.place`)}</p>
+              <p className="mt-1.5 text-muted">{t(`${key}.text`)}</p>
             </div>
-            <p className="basis-[560px] text-muted">{t(`${key}.text`)}</p>
-          </div>
-          <div aria-hidden="true" className="relative h-[26px]">
-            <div className="absolute inset-x-0 top-3 h-0.5 bg-line"/>
-            <Reveal move="wipe" className={`absolute inset-y-0 rounded ${bar}`}/>
-          </div>
-        </div>
-      ))}
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }

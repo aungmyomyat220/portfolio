@@ -2,6 +2,8 @@
 import {useEffect, useRef, useState} from "react";
 import {useLocale, useTranslations} from "next-intl";
 import Nav from "@/components/nav";
+import Orbit from "@/components/orbit";
+import {CV} from "@/data/links";
 import {LetterPile} from "@/lib/letter-pile";
 
 // Each line is a list of words, so the headline only wraps between them.
@@ -21,7 +23,7 @@ function Headline({locale, label}) {
   );
 
   return (
-    <h1 className="display mt-13 text-[13.2vw] leading-[.98] md:text-[clamp(52px,9.1vw,134px)]">
+    <h1 className="display text-[clamp(34px,10vw,52px)] md:text-[clamp(34px,4.5vw,54px)]">
       <span className="sr-only">{label}</span>
       {lines.map((words, line) => (
         <span key={line} aria-hidden="true" className={`flex flex-wrap ${locale === "en" ? "gap-x-[.24em]" : ""}`}>
@@ -80,32 +82,30 @@ export default function Hero() {
     <header
       ref={heroRef}
       onPointerMove={(e) => broken && pileRef.current.push(e.clientX, e.clientY)}
-      className={`overflow-hidden transition-colors duration-350 ${broken ? "bg-orange text-night" : "bg-blue text-white"}`}
+      className={`overflow-hidden transition-colors duration-350 ${broken ? "bg-orange text-night" : "bg-navy text-white"}`}
     >
-      <div className="wrap flex min-h-[760px] flex-col pt-6 pb-11">
+      <div className="wrap pt-5 pb-14 md:pb-20">
         <Nav/>
-        <Headline locale={locale} label={t("headline")}/>
-        <div className="mt-auto pt-[90px]">
-          <div ref={floorRef} className="flex flex-wrap items-end justify-between gap-x-12 gap-y-7">
-            <p aria-live="polite" className="min-h-[91px] max-w-[30em] text-[21px] leading-[1.45]">
-              {t(broken ? "broken" : mode === "fixed" ? "fixed" : "intro")}
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <button
-                type="button"
-                onClick={toggle}
-                className={`min-h-[60px] rounded-md px-[30px] text-[19px] font-bold transition-transform active:scale-96 ${broken ? "bg-night text-white" : "bg-white text-night"}`}
-              >
-                {t(broken ? "fix" : "break")}
-              </button>
-              <a
-                href="#contact"
-                className="inline-flex min-h-[60px] items-center rounded-md border-2 px-[30px] text-[19px] font-bold transition-transform active:scale-96"
-              >
-                {t("contact")}
-              </a>
+        <div className="mt-12 grid items-center gap-x-12 gap-y-12 md:mt-16 md:grid-cols-[minmax(0,1fr)_34%] lg:gap-x-16">
+          <div>
+            <p className={`mb-4 text-lg font-medium ${broken ? "" : "text-sky"}`}>{t("name")}{t("comma")}{t("role")}</p>
+            <Headline locale={locale} label={t("headline")}/>
+            <div ref={floorRef} className="pt-7">
+              <p aria-live="polite" className="mb-8 min-h-[120px] max-w-[34em] text-lg sm:min-h-[90px] lg:min-h-[60px] text-pretty">
+                {t(broken ? "broken" : mode === "fixed" ? "fixed" : "intro")}
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href={CV} target="_blank" rel="noopener noreferrer"
+                  className={`button ${broken ? "border-night bg-night text-white" : "border-white bg-white text-navy"}`}
+                >
+                  {t("cv")}
+                </a>
+                <button type="button" onClick={toggle} className="button">{t(broken ? "fix" : "break")}</button>
+              </div>
             </div>
           </div>
+          <Orbit fallen={broken} label={t("portrait")}/>
         </div>
       </div>
     </header>

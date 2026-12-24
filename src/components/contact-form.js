@@ -3,8 +3,8 @@ import {useState} from "react";
 import {useTranslations} from "next-intl";
 import {sendMailHook} from "../../hook/sendMailHook";
 
-const LABEL = "flex flex-col gap-1.5 font-semibold";
-const FIELD = "rounded-md bg-white px-4 font-normal text-night";
+const LABEL = "flex flex-col gap-1.5 text-base font-medium";
+const FIELD = "rounded-lg bg-white px-4 font-normal text-night";
 
 export default function ContactForm() {
   const t = useTranslations("Contact");
@@ -29,21 +29,21 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="flex flex-col gap-5">
       <label className={LABEL}>
         {t("name")}
-        <input type="text" name="name" autoComplete="name" required maxLength={100} className={`${FIELD} h-[54px]`}/>
+        <input type="text" name="name" autoComplete="name" required maxLength={100} className={`${FIELD} h-12`}/>
       </label>
       <label className={LABEL}>
         {t("email")}
-        <input type="email" name="email" autoComplete="email" required maxLength={254} className={`${FIELD} h-[54px]`}/>
+        <input type="email" name="email" autoComplete="email" required maxLength={254} className={`${FIELD} h-12`}/>
       </label>
       <label className={LABEL}>
         {t("message")}
-        <textarea name="content" rows={5} required maxLength={5000} className={`${FIELD} resize-y py-3.5`}/>
+        <textarea name="content" rows={4} required maxLength={5000} className={`${FIELD} resize-y py-3.5`}/>
       </label>
       <div className="flex flex-wrap items-center gap-4">
         <button
           type="submit"
           aria-disabled={status === "sending"}
-          className="min-h-[60px] rounded-md bg-night px-[34px] text-[19px] font-bold transition-transform active:scale-96 aria-disabled:opacity-70"
+          className="button border-white bg-white text-navy aria-disabled:opacity-70"
         >
           {t(status === "sending" ? "sending" : "send")}
         </button>

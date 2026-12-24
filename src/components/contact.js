@@ -1,25 +1,24 @@
 import {useTranslations} from "next-intl";
 import ContactForm from "@/components/contact-form";
 import SectionTitle from "@/components/section-title";
-
-const CV = "https://drive.google.com/file/d/1GCx00ooykx07UB3G2Gh8IrWF90owbMTD/view?usp=sharing";
+import {CV, GITHUB, LINKEDIN} from "@/data/links";
 
 export default function Contact() {
   const t = useTranslations("Contact");
   const links = [
-    ["GitHub", "https://github.com/aungmyomyat220"],
-    ["LinkedIn", "https://www.linkedin.com/in/aung-myo-myat-33b4941a4/"],
+    ["GitHub", GITHUB],
+    ["LinkedIn", LINKEDIN],
     [t("cv"), CV],
   ];
 
   return (
-    <footer id="contact" className="mt-40 bg-blue text-white">
-      <div className="wrap pt-22 pb-9 md:pt-28">
-        <div className="grid gap-x-20 gap-y-14 lg:grid-cols-2">
+    <footer id="contact" className="mt-20 bg-navy md:mt-28 text-white">
+      <div className="wrap pt-16 pb-7 md:pt-20">
+        <div className="grid gap-x-20 gap-y-10 lg:grid-cols-2">
           <div>
-            <SectionTitle className="mb-7">{t("title")}</SectionTitle>
-            <p className="mb-6 text-[21px]">{t("text")}</p>
-            <div className="flex flex-wrap gap-x-7 gap-y-1 font-bold">
+            <SectionTitle className="mb-4">{t("title")}</SectionTitle>
+            <p className="mb-4 text-lg">{t("text")}</p>
+            <div className="flex flex-wrap gap-x-7 gap-y-1 font-medium">
               {links.map(([label, href]) => (
                 <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="link py-2.5">{label}</a>
               ))}
@@ -27,7 +26,7 @@ export default function Contact() {
           </div>
           <ContactForm/>
         </div>
-        <div className="mt-22 flex flex-wrap items-center justify-between gap-x-8 gap-y-2">
+        <div className="mt-14 flex text-base flex-wrap items-center justify-between gap-x-8 gap-y-2">
           <span>© {new Date().getFullYear()} Aung Myo Myat</span>
           <a href="#top" className="link py-2.5">{t("top")}</a>
         </div>
