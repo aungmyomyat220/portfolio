@@ -22,8 +22,8 @@ export default function Nav() {
   const other = locale === "en" ? "jp" : "en";
 
   return (
-    <nav aria-label={t("label")} className="flex flex-wrap items-center gap-x-4 gap-y-3 text-base font-medium md:gap-x-8">
-      <a href={`/${locale}#top`} className="mr-auto py-2.5 text-lg font-semibold">{t("name")}</a>
+    <nav aria-label={t("label")} className="flex flex-wrap items-center gap-x-1 gap-y-3 text-base min-[420px]:gap-x-3 font-medium md:gap-x-8">
+      <a href={`/${locale}#top`} className="mr-auto py-2.5 font-semibold min-[420px]:text-lg">{t("name")}</a>
       <div
         id="nav-links"
         className={`${open ? "flex" : "hidden"} order-last basis-full flex-col text-xl md:order-none md:flex md:basis-auto md:flex-row md:gap-8 md:text-base`}

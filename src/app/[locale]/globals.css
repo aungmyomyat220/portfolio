@@ -30,7 +30,6 @@
   --color-accent: var(--accent);
   --font-sans: var(--font-figtree), var(--font-jp), "Helvetica Neue", Arial, sans-serif;
   --font-handwritten: var(--font-hand), var(--font-hand-jp), cursive;
-  --font-myanmar: var(--font-mm), sans-serif;
 }
 
 @layer base {
@@ -125,6 +124,19 @@
 }
 
 /* The strip of tape that holds it on the page */
+/* A caption shrinks to fit its photo. --ems is its length in letter widths. */
+.print {
+  container-type: inline-size;
+
+  & figcaption {
+    font-size: min(19px, 96cqw / var(--ems));
+
+    @media (width >= 48rem) {
+      font-size: min(27px, 96cqw / var(--ems));
+    }
+  }
+}
+
 .print::before {
   position: absolute;
   top: -11px;

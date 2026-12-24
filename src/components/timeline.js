@@ -1,7 +1,7 @@
 import {useTranslations} from "next-intl";
 import SectionTitle from "@/components/section-title";
 
-const STEPS = ["developer", "qa", "student"];
+const STEPS = ["engineer", "developer", "qa", "student"];
 
 export default function Timeline() {
   const t = useTranslations("Timeline");
@@ -15,7 +15,7 @@ export default function Timeline() {
             <div>
               <h3 className="text-xl leading-snug font-semibold">{t(`${key}.role`)}</h3>
               <p className="font-medium">{t(`${key}.place`)}</p>
-              <p className="mt-1.5 text-muted">{t(`${key}.text`)}</p>
+              {t.has(`${key}.text`) && <p className="mt-1.5 text-muted">{t(`${key}.text`)}</p>}
             </div>
             {/* The line and its dots */}
             <span aria-hidden="true" className="absolute top-3 -bottom-3 left-[7px] w-0.5 bg-line group-last:hidden md:left-[181px]"/>

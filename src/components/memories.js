@@ -30,7 +30,10 @@ export default function Memories() {
                     sizes={`(min-width: 768px) ${Math.round(shape * 380)}px, 90vw`}
                     className="h-auto w-full"
                   />
-                  <figcaption className="py-1 text-center font-handwritten text-[19px] leading-snug whitespace-nowrap md:py-2 md:text-[27px]">
+                  <figcaption
+                    className="py-1 text-center font-handwritten leading-snug whitespace-nowrap md:py-2"
+                    style={{"--ems": caption.length * (locale === "jp" ? 1 : 0.5)}}
+                  >
                     {caption}
                   </figcaption>
                 </Reveal>

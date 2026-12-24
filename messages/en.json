@@ -1,14 +1,14 @@
 {
   "Meta": {
-    "title": "Aung Myo Myat, web developer",
-    "description": "Aung Myo Myat is a web developer who started as a QA engineer. See the projects, timeline and tech stack.",
+    "title": "Aung Myo Myat, software engineer",
+    "description": "Aung Myo Myat is a software engineer in Japan who started as a QA engineer. See the project, timeline and tech stack.",
     "techTitle": "Tech stack | Aung Myo Myat",
     "techDescription": "The frontend, backend and tools Aung Myo Myat works with, and how well."
   },
   "Nav": {
     "label": "Main",
     "name": "Aung Myo Myat",
-    "work": "Projects",
+    "work": "Project",
     "skills": "Tech stack",
     "menu": "Menu",
     "otherLanguage": "日本語",
@@ -18,8 +18,8 @@
   },
   "Hero": {
     "name": "Aung Myo Myat",
-    "role": "Web Developer",
-    "intro": "I build websites and web applications at GIC Myanmar. I started as a QA engineer, so I know how to look for what can go wrong in an app.",
+    "role": "Software Engineer",
+    "intro": "I’m a software engineer at GIC Japan in Miyazaki. I started as a QA engineer, so I know how to look for what can go wrong in an app.",
     "portrait": "Portrait of Aung Myo Myat",
     "cv": "Download CV",
     "headline": "I used to break software. Now I build it.",
@@ -30,14 +30,10 @@
     "comma": ", "
   },
   "Work": {
-    "title": "Projects",
+    "title": "Project",
     "cloudAcademy": "Exam prep for AWS and Kubernetes certifications, explained in Burmese: 1,173 practice questions, timed mock exams and hands-on labs.",
     "cloudAcademyImage": "Cloud Academy, showing the AWS learning roadmap explained in Burmese",
-    "openCloudAcademy": "Open Cloud Academy",
-    "bayDin": "A Burmese fortune-telling app. Pick a question, point at a number, get your answer.",
-    "openBayDin": "Open the app",
-    "blog": "A blog in the style of Medium, where people follow writers, like posts and comment.",
-    "openBlog": "Open the blog"
+    "openCloudAcademy": "Open Cloud Academy"
   },
   "Skills": {
     "title": "Tech stack",
@@ -68,8 +64,13 @@
     "developer": {
       "role": "Web Developer",
       "place": "GIC Myanmar",
-      "text": "Building websites and web applications.",
-      "years": "2023 to present"
+      "text": "Built websites and web applications.",
+      "years": "2023 to 2025"
+    },
+    "engineer": {
+      "role": "Software Engineer",
+      "place": "GIC Japan, Miyazaki",
+      "years": "2026 to present"
     }
   },
   "Memories": {
@@ -77,5 +78,8 @@
   },
   "Footer": {
     "cv": "Download CV"
+  },
+  "Social": {
+    "label": "Social links"
   }
 }
