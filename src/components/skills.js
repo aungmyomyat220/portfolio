@@ -1,25 +1,26 @@
-import {useTranslations} from "next-intl";
+import Link from "next/link";
+import {useLocale, useTranslations} from "next-intl";
+import BallPit from "@/components/ball-pit";
 import SectionTitle from "@/components/section-title";
-import skills from "@/data/skills.json";
-
-const LEVELS = [
-  {key: "advanced", type: "display text-[clamp(32px,4.6vw,64px)] leading-[1.15]"},
-  {key: "intermediate", type: "text-[clamp(24px,2.7vw,38px)] leading-snug font-medium tracking-[-.02em]"},
-  {key: "basic", type: "text-2xl"},
-];
 
 export default function Skills() {
   const t = useTranslations("Skills");
+  const locale = useLocale();
   return (
-    <section id="skills" className="wrap pt-22 md:pt-30">
-      <SectionTitle className="mb-4">{t("title")}</SectionTitle>
-      <p className="mb-12 text-[21px] text-muted">{t("note")}</p>
-      {LEVELS.map(({key, type}) => (
-        <div key={key} className="mb-10 last:mb-0">
-          <h3 className="mb-2.5 font-bold">{t(key)}</h3>
-          <p className={type}>{skills[key].join(", ")}</p>
+    <section id="skills" className="mt-22 bg-navy pt-22 text-white md:mt-36 md:pt-28">
+      <div className="wrap">
+        <SectionTitle className="mb-6">{t("title")}</SectionTitle>
+        <div className="flex flex-wrap items-center justify-between gap-x-12 gap-y-6">
+          <p className="max-w-[32em] text-[21px]">{t("note")}</p>
+          <Link
+            href={`/${locale}/techstack`}
+            className="inline-flex min-h-[60px] items-center rounded-md bg-orange px-[30px] text-[19px] font-bold text-night transition-transform active:scale-96"
+          >
+            {t("all")}
+          </Link>
         </div>
-      ))}
+      </div>
+      <BallPit/>
     </section>
   );
 }

@@ -1,8 +1,8 @@
 "use client";
 import {useEffect, useRef, useState} from "react";
-import Image from "next/image";
 import {useLocale, useTranslations} from "next-intl";
 import Nav from "@/components/nav";
+import Orbit from "@/components/orbit";
 import {LetterPile} from "@/lib/letter-pile";
 
 // Each line is a list of words, so the headline only wraps between them.
@@ -85,7 +85,7 @@ export default function Hero() {
     >
       <div className="wrap flex min-h-[760px] flex-col pt-6 pb-11">
         <Nav/>
-        <div className="mt-13 grid grow gap-x-[5%] gap-y-12 md:grid-cols-[minmax(0,1fr)_30%] md:items-end">
+        <div className="mt-13 grid grow gap-x-[4%] gap-y-12 md:grid-cols-[minmax(0,1fr)_38%]">
           <div className="flex h-full flex-col">
             <Headline locale={locale} label={t("headline")}/>
             <div className="mt-auto pt-[90px]">
@@ -111,12 +111,7 @@ export default function Hero() {
               </div>
             </div>
           </div>
-          {/* A demo picture. To change it, replace public/image/portrait.jpg. */}
-          <Image
-            src="/image/portrait.jpg" alt={t("portrait")} width={960} height={1200} priority
-            sizes="(min-width: 768px) 30vw, 90vw"
-            className={`aspect-square w-full origin-top-left rounded-[10px] object-cover object-top transition-transform duration-700 ease-[cubic-bezier(.3,2.2,.5,1)] motion-reduce:transition-none md:aspect-[4/5] ${broken ? "rotate-6" : ""}`}
-          />
+          <Orbit fallen={broken} label={t("portrait")}/>
         </div>
       </div>
     </header>

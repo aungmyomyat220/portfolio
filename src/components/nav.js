@@ -1,8 +1,9 @@
 "use client";
 import {useState} from "react";
+import {usePathname} from "next/navigation";
 import {useLocale, useTranslations} from "next-intl";
 
-const SECTIONS = ["work", "path", "skills", "contact"];
+const LINKS = [["work", "#work"], ["skills", "/techstack"], ["path", "#path"], ["contact", "#contact"]];
 
 function toggleTheme() {
   const dark = document.documentElement.classList.toggle("dark");
@@ -17,21 +18,22 @@ export default function Nav() {
   const t = useTranslations("Nav");
   const locale = useLocale();
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const other = locale === "en" ? "jp" : "en";
 
   return (
     <nav aria-label={t("label")} className="flex flex-wrap items-center gap-x-4 gap-y-3 font-semibold md:gap-x-7">
-      <a href="#top" className="mr-auto py-2.5 text-xl">{t("name")}</a>
+      <a href={`/${locale}#top`} className="mr-auto py-2.5 text-xl">{t("name")}</a>
       <div
         id="nav-links"
         className={`${open ? "flex" : "hidden"} order-last basis-full flex-col text-2xl md:order-none md:flex md:basis-auto md:flex-row md:gap-7 md:text-lg`}
       >
-        {SECTIONS.map((id) => (
-          <a key={id} href={`#${id}`} onClick={() => setOpen(false)} className="link py-3 md:py-2.5">{t(id)}</a>
+        {LINKS.map(([id, to]) => (
+          <a key={id} href={`/${locale}${to}`} onClick={() => setOpen(false)} className="link py-3 md:py-2.5">{t(id)}</a>
         ))}
       </div>
       {/* A full page load, because React would drop the theme class from <html> on a client-side switch. */}
-      <a href={`/${other}`} hrefLang={other === "jp" ? "ja" : "en"} lang={other === "jp" ? "ja" : "en"} className="flex min-h-11 items-center">
+      <a href={pathname.replace(`/${locale}`, `/${other}`)} hrefLang={other === "jp" ? "ja" : "en"} lang={other === "jp" ? "ja" : "en"} className="flex min-h-11 items-center">
         {t("otherLanguage")}
       </a>
       <button type="button" onClick={toggleTheme} aria-label={t("theme")} className="flex size-11 items-center justify-center">

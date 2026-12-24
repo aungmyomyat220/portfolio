@@ -1,5 +1,25 @@
 {
-  "advanced": ["React", "JavaScript", "HTML", "Tailwind", "Node.js", "Express", "Git", "Postman"],
-  "intermediate": ["Next.js", "CSS", "Java", "MongoDB", "MySQL", "Docker", "GitLab"],
-  "basic": ["Python", "AWS"]
+  "frontend": [
+    {"name": "React", "icon": "react", "level": "advanced"},
+    {"name": "JavaScript", "icon": "javascript", "level": "advanced"},
+    {"name": "HTML", "icon": "html", "level": "advanced"},
+    {"name": "Tailwind", "icon": "tailwind", "level": "advanced"},
+    {"name": "Next.js", "icon": "nextjs", "level": "intermediate"},
+    {"name": "CSS", "icon": "css", "level": "intermediate"}
+  ],
+  "backend": [
+    {"name": "Node.js", "icon": "nodejs", "level": "advanced"},
+    {"name": "Express", "icon": "express", "level": "advanced"},
+    {"name": "MongoDB", "icon": "mongodb", "level": "intermediate"},
+    {"name": "MySQL", "icon": "mysql", "level": "intermediate"},
+    {"name": "Java", "icon": "java", "level": "intermediate"},
+    {"name": "Python", "icon": "python", "level": "basic"}
+  ],
+  "tools": [
+    {"name": "Git", "icon": "git", "level": "advanced"},
+    {"name": "Postman", "icon": "postman", "level": "advanced"},
+    {"name": "Docker", "icon": "docker", "level": "intermediate"},
+    {"name": "GitLab", "icon": "gitlab", "level": "intermediate"},
+    {"name": "AWS", "icon": "aws", "level": "basic"}
+  ]
 }

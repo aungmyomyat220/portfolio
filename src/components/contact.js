@@ -17,7 +17,7 @@ export default function Contact() {
       <div className="wrap pt-22 pb-9 md:pt-28">
         <div className="grid gap-x-20 gap-y-14 lg:grid-cols-2">
           <div>
-            <SectionTitle className="mb-7">{t("title")}</SectionTitle>
+            <SectionTitle size="medium" className="mb-7">{t("title")}</SectionTitle>
             <p className="mb-6 text-[21px]">{t("text")}</p>
             <div className="flex flex-wrap gap-x-7 gap-y-1 font-bold">
               {links.map(([label, href]) => (
