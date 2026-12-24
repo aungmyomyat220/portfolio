@@ -14,17 +14,17 @@ const ICONS = {
   ),
 };
 
-const LINKS = [["GitHub", GITHUB], ["LinkedIn", LINKEDIN], ["Instagram", INSTAGRAM]].filter(([, href]) => href);
+const LINKS = [["GitHub", GITHUB], ["LinkedIn", LINKEDIN], ["Instagram", INSTAGRAM]];
 
 export default function SocialLinks({className = ""}) {
   const t = useTranslations("Social");
   return (
-    <ul aria-label={t("label")} className={`flex flex-wrap gap-x-7 gap-y-1 text-base font-medium ${className}`}>
+    <ul aria-label={t("label")} className={`flex flex-wrap gap-x-4 gap-y-1 sm:gap-x-7 text-base font-medium ${className}`}>
       {LINKS.map(([name, href]) => (
         <li key={name}>
           <a
             href={href} target="_blank" rel="noopener noreferrer"
-            className="flex min-h-11 items-center gap-2.5 underline-offset-6 hover:underline"
+            className="flex min-h-11 items-center gap-2 underline-offset-6 hover:underline"
           >
             <svg width="22" height="22" viewBox="0 0 128 128" aria-hidden="true">{ICONS[name]}</svg>
             {name}

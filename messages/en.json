@@ -19,7 +19,7 @@
   "Hero": {
     "name": "Aung Myo Myat",
     "role": "Software Engineer",
-    "intro": "I’m a software engineer in Japan. I started as a QA engineer, so I know how to look for what can go wrong in an app.",
+    "intro": "I’m a software engineer at GIC Japan in Miyazaki. I started as a QA engineer, so I know how to look for what can go wrong in an app.",
     "portrait": "Portrait of Aung Myo Myat",
     "cv": "Download CV",
     "headline": "I used to break software. Now I build it.",
@@ -65,11 +65,11 @@
       "role": "Web Developer",
       "place": "GIC Myanmar",
       "text": "Built websites and web applications.",
-      "years": "From 2023"
+      "years": "2023 to 2025"
     },
     "engineer": {
       "role": "Software Engineer",
-      "place": "Japan",
+      "place": "GIC Japan, Miyazaki",
       "years": "2026 to 2027"
     }
   },
