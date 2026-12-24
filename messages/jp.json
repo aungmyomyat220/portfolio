@@ -26,16 +26,17 @@
     "broken": "壊れましたね。お見事です。いろいろ投げてみてください。そのあと直します。",
     "fixed": "直りました。壊れているところを見つけて、動くようにする。それが私の仕事です。",
     "break": "このページを壊す",
-    "fix": "直す"
+    "fix": "直す",
+    "comma": "、"
   },
   "Work": {
     "title": "制作物",
-    "cloudAcademy": "AWSとKubernetesの認定試験対策アプリ。ビルマ語の解説つきで、練習問題1,173問、時間制限つき模擬試験、実践ラボを収録。Next.js、TypeScript、Postgresで開発。",
+    "cloudAcademy": "AWSとKubernetesの認定試験対策アプリ。ビルマ語の解説つきで、練習問題1,173問、時間制限つき模擬試験、実践ラボを収録。",
     "cloudAcademyImage": "Cloud Academyの画面。AWSの学習ロードマップをビルマ語で解説",
     "openCloudAcademy": "Cloud Academyを開く",
-    "bayDin": "ミャンマーの占いアプリ。質問を選び、数字を指すと答えが出ます。Next.js、Express、MongoDBで開発。",
+    "bayDin": "ミャンマーの占いアプリ。質問を選び、数字を指すと答えが出ます。",
     "openBayDin": "アプリを開く",
-    "blog": "Medium風のブログアプリ。フォロー、いいね、コメントができます。Next.js、Express、MongoDBで開発。",
+    "blog": "Medium風のブログアプリ。フォロー、いいね、コメントができます。",
     "openBlog": "ブログを開く"
   },
   "Path": {

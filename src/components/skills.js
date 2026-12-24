@@ -1,21 +1,16 @@
 import Link from "next/link";
 import {useLocale, useTranslations} from "next-intl";
 import SectionTitle from "@/components/section-title";
-import TechLogo from "@/components/tech-logo";
-import skills from "@/data/skills.json";
+import SkillGroups from "@/components/skill-groups";
 
 export default function Skills() {
   const t = useTranslations("Skills");
   const locale = useLocale();
   return (
-    <section id="skills" className="wrap pt-22 md:pt-32">
-      <SectionTitle className="mb-10 md:mb-12">{t("title")}</SectionTitle>
-      <ul className="grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-5">
-        {Object.values(skills).flat().map(({name, icon}) => (
-          <li key={name} className="flex items-center gap-3.5 font-semibold"><TechLogo icon={icon}/>{name}</li>
-        ))}
-      </ul>
-      <Link href={`/${locale}/techstack`} className="link mt-8 inline-block py-2.5 font-bold">{t("all")}</Link>
+    <section id="skills" className="wrap pt-20 md:pt-28">
+      <SectionTitle className="mb-6 md:mb-8">{t("title")}</SectionTitle>
+      <SkillGroups heading="h3"/>
+      <Link href={`/${locale}/techstack`} className="link inline-block py-2.5 font-semibold">{t("all")}</Link>
     </section>
   );
 }

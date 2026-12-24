@@ -26,20 +26,21 @@
     "broken": "You broke it. Good find. Throw things around, then let me repair it.",
     "fixed": "All fixed. That’s the job: find what’s broken and make it work.",
     "break": "Break this page",
-    "fix": "Fix it"
+    "fix": "Fix it",
+    "comma": ", "
   },
   "Work": {
     "title": "Projects",
-    "cloudAcademy": "Exam prep for AWS and Kubernetes certifications, explained in Burmese: 1,173 practice questions, timed mock exams and hands-on labs. Built with Next.js, TypeScript and Postgres.",
+    "cloudAcademy": "Exam prep for AWS and Kubernetes certifications, explained in Burmese: 1,173 practice questions, timed mock exams and hands-on labs.",
     "cloudAcademyImage": "Cloud Academy, showing the AWS learning roadmap explained in Burmese",
     "openCloudAcademy": "Open Cloud Academy",
-    "bayDin": "A Burmese fortune-telling app. Pick a question, point at a number, get your answer. Built with Next.js, Express and MongoDB.",
+    "bayDin": "A Burmese fortune-telling app. Pick a question, point at a number, get your answer.",
     "openBayDin": "Open the app",
-    "blog": "A blog in the style of Medium, where people follow writers, like posts and comment. Built with Next.js, Express and MongoDB.",
+    "blog": "A blog in the style of Medium, where people follow writers, like posts and comment.",
     "openBlog": "Open the blog"
   },
   "Path": {
-    "title": "Experience and education",
+    "title": "Experience",
     "student": {
       "role": "Information Technology student",
       "place": "Mawlamyine Technology University",

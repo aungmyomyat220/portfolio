@@ -22,7 +22,7 @@ export default function Orbit({fallen, label}) {
   }, [fallen]);
 
   return (
-    <div ref={boxRef} className={`relative aspect-square w-full self-end justify-self-center max-md:max-w-[440px] ${fallen ? "cursor-grab touch-pan-y select-none" : ""}`}>
+    <div ref={boxRef} className={`relative aspect-square w-full justify-self-center max-md:max-w-[340px] ${fallen ? "cursor-grab touch-pan-y select-none" : ""}`}>
       <div aria-hidden="true" className={`absolute inset-[8%] rounded-full border-2 border-dashed border-sky/35 transition-opacity ${fallen ? "opacity-0" : ""}`}/>
       {/* A demo picture. To change it, replace public/image/portrait.jpg. */}
       <Image

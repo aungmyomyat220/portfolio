@@ -12,8 +12,6 @@ const HEADLINES = {
   jp: [["壊す", "仕事から、"], ["つくる", "仕事へ。"]],
 };
 
-const BUTTON = "inline-flex min-h-[60px] items-center rounded-md border-2 px-[30px] text-[19px] font-bold transition-transform active:scale-96";
-
 function Headline({locale, label}) {
   let count = 0;
   const lines = HEADLINES[locale].map((words) =>
@@ -25,7 +23,7 @@ function Headline({locale, label}) {
   );
 
   return (
-    <h1 className="display text-[13.6vw] leading-none md:text-[clamp(46px,6.9vw,100px)]">
+    <h1 className="display text-[clamp(34px,10vw,52px)] md:text-[clamp(34px,4.5vw,54px)]">
       <span className="sr-only">{label}</span>
       {lines.map((words, line) => (
         <span key={line} aria-hidden="true" className={`flex flex-wrap ${locale === "en" ? "gap-x-[.24em]" : ""}`}>
@@ -86,29 +84,24 @@ export default function Hero() {
       onPointerMove={(e) => broken && pileRef.current.push(e.clientX, e.clientY)}
       className={`overflow-hidden transition-colors duration-350 ${broken ? "bg-orange text-night" : "bg-navy text-white"}`}
     >
-      <div className="wrap flex min-h-[760px] flex-col pt-6 pb-11">
+      <div className="wrap pt-5 pb-14 md:pb-20">
         <Nav/>
-        <div className="mt-12 grid grow gap-x-[4%] gap-y-12 md:grid-cols-[minmax(0,1fr)_38%]">
-          <div className="flex h-full flex-col">
-            <p className="mb-6 text-[clamp(22px,2.2vw,30px)] leading-snug font-bold">
-              {t("name")}
-              <span className={`block font-medium ${broken ? "" : "text-sky"}`}>{t("role")}</span>
-            </p>
+        <div className="mt-12 grid items-center gap-x-12 gap-y-12 md:mt-16 md:grid-cols-[minmax(0,1fr)_34%] lg:gap-x-16">
+          <div>
+            <p className={`mb-4 text-lg font-medium ${broken ? "" : "text-sky"}`}>{t("name")}{t("comma")}{t("role")}</p>
             <Headline locale={locale} label={t("headline")}/>
-            <div className="mt-auto pt-14">
-              <div ref={floorRef}>
-                <p aria-live="polite" className="mb-7 min-h-[96px] max-w-[30em] text-xl text-pretty">
-                  {t(broken ? "broken" : mode === "fixed" ? "fixed" : "intro")}
-                </p>
-                <div className="flex flex-wrap gap-3">
-                  <a
-                    href={CV} target="_blank" rel="noopener noreferrer"
-                    className={`${BUTTON} ${broken ? "border-night bg-night text-white" : "border-white bg-white text-navy"}`}
-                  >
-                    {t("cv")}
-                  </a>
-                  <button type="button" onClick={toggle} className={BUTTON}>{t(broken ? "fix" : "break")}</button>
-                </div>
+            <div ref={floorRef} className="pt-7">
+              <p aria-live="polite" className="mb-8 min-h-[120px] max-w-[34em] text-lg sm:min-h-[90px] lg:min-h-[60px] text-pretty">
+                {t(broken ? "broken" : mode === "fixed" ? "fixed" : "intro")}
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href={CV} target="_blank" rel="noopener noreferrer"
+                  className={`button ${broken ? "border-night bg-night text-white" : "border-white bg-white text-navy"}`}
+                >
+                  {t("cv")}
+                </a>
+                <button type="button" onClick={toggle} className="button">{t(broken ? "fix" : "break")}</button>
               </div>
             </div>
           </div>

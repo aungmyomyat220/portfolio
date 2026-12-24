@@ -22,14 +22,14 @@ export default function Nav() {
   const other = locale === "en" ? "jp" : "en";
 
   return (
-    <nav aria-label={t("label")} className="flex flex-wrap items-center gap-x-4 gap-y-3 font-semibold md:gap-x-7">
-      <a href={`/${locale}#top`} className="mr-auto py-2.5 text-xl">{t("name")}</a>
+    <nav aria-label={t("label")} className="flex flex-wrap items-center gap-x-4 gap-y-3 text-base font-medium md:gap-x-8">
+      <a href={`/${locale}#top`} className="mr-auto py-2.5 text-lg font-semibold">{t("name")}</a>
       <div
         id="nav-links"
-        className={`${open ? "flex" : "hidden"} order-last basis-full flex-col text-2xl md:order-none md:flex md:basis-auto md:flex-row md:gap-7 md:text-lg`}
+        className={`${open ? "flex" : "hidden"} order-last basis-full flex-col text-xl md:order-none md:flex md:basis-auto md:flex-row md:gap-8 md:text-base`}
       >
         {LINKS.map(([id, to]) => (
-          <a key={id} href={`/${locale}${to}`} onClick={() => setOpen(false)} className="link py-3 md:py-2.5">{t(id)}</a>
+          <a key={id} href={`/${locale}${to}`} onClick={() => setOpen(false)} className="py-3 decoration-1 underline-offset-6 hover:underline md:py-2.5">{t(id)}</a>
         ))}
       </div>
       {/* A full page load, because React would drop the theme class from <html> on a client-side switch. */}
@@ -37,7 +37,7 @@ export default function Nav() {
         {t("otherLanguage")}
       </a>
       <button type="button" onClick={toggleTheme} aria-label={t("theme")} className="flex size-11 items-center justify-center">
-        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true">
           <circle cx="11" cy="11" r="9" fill="none" stroke="currentColor" strokeWidth="2"/>
           <path d="M11 2a9 9 0 0 1 0 18z" fill="currentColor"/>
         </svg>
