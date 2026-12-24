@@ -3,6 +3,7 @@ import {useEffect, useRef, useState} from "react";
 import Image from "next/image";
 import {useLocale, useTranslations} from "next-intl";
 import Nav from "@/components/nav";
+import SocialLinks from "@/components/social-links";
 import {CV} from "@/data/links";
 import {LetterPile} from "@/lib/letter-pile";
 
@@ -88,7 +89,7 @@ export default function Hero() {
         <Nav/>
         <div className="mt-12 grid items-center gap-x-12 gap-y-9 md:mt-16 md:grid-cols-[minmax(0,1fr)_30%] lg:gap-x-16">
           <div>
-            <p className="mb-4 text-lg font-medium text-accent">{t("name")}{t("comma")}{t("role")}</p>
+            <p className="mb-4 text-lg font-medium text-accent">{t("name")}{t("comma")}<span className="inline-block">{t("role")}</span></p>
             <Headline locale={locale} label={t("headline")}/>
             <div ref={floorRef} className="pt-7">
               <p aria-live="polite" className="mb-8 min-h-[120px] max-w-[34em] text-lg sm:min-h-[90px] lg:min-h-[60px] text-pretty">
@@ -98,6 +99,7 @@ export default function Hero() {
                 <a href={CV} target="_blank" rel="noopener noreferrer" className="button border-ink bg-ink text-paper">{t("cv")}</a>
                 <button type="button" onClick={toggle} className="button border-line">{t(broken ? "fix" : "break")}</button>
               </div>
+              <SocialLinks className="mt-6"/>
             </div>
           </div>
           {/* To change the picture, replace public/image/portrait.jpg. */}
