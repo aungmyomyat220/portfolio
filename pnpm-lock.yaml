@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@builderstack/react':
+        specifier: 1.0.0
+        version: 1.0.0(react@19.3.1)
       next:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@7.29.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -109,6 +112,11 @@ packages:
   '@babel/types@7.29.20':
     resolution: {integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==}
     engines: {node: '>=6.9.0'}
+
+  '@builderstack/react@1.0.0':
+    resolution: {integrity: sha512-FGYPqR2IK7HgFuuV1uoSmMJZCW9I7QmajDYQ5AIDH/5pMEF8XWlP14MCuf6Ff8wwsXNipqhbkt1SXJ1Q+zRDGg==}
+    peerDependencies:
+      react: ^18.2.0 || ^19.0.0
 
   '@cacheable/memory@2.2.2':
     resolution: {integrity: sha512-3hVfIqv0zB6W6TmFQS/O5qJY5G/PHpIFWn97VJso4m/GhjQra3X5Pwr7ST1e2QH5I0XBVCY55IK4ZvaP/HO1qw==}
@@ -2345,6 +2353,10 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.29.20
       '@babel/helper-validator-identifier': 7.29.20
+
+  '@builderstack/react@1.0.0(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
 
   '@cacheable/memory@2.2.2':
     dependencies:

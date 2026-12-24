@@ -2,6 +2,7 @@
 import {useState} from "react";
 import {usePathname} from "next/navigation";
 import {useLocale, useTranslations} from "next-intl";
+import {Theme} from "@builderstack/react";
 
 const LINKS = [["work", "#work"], ["timeline", "#timeline"], ["skills", "/techstack"], ["memories", "#memories"]];
 
@@ -37,10 +38,7 @@ export default function Nav() {
         {t("otherLanguage")}
       </a>
       <button type="button" onClick={toggleTheme} aria-label={t("theme")} className="flex size-11 items-center justify-center">
-        <svg width="20" height="20" viewBox="0 0 22 22" aria-hidden="true">
-          <circle cx="11" cy="11" r="9" fill="none" stroke="currentColor" strokeWidth="2"/>
-          <path d="M11 2a9 9 0 0 1 0 18z" fill="currentColor"/>
-        </svg>
+        <Theme size={24}/>
       </button>
       <button
         type="button"
